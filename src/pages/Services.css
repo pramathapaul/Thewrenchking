@@ -1,0 +1,24 @@
+/* src/pages/Services.css */
+
+/* 🔰 Banner styling */
+.services-banner {
+  background-image: url('https://images.pexels.com/photos/162553/keys-workshop-mechanic-tools-162553.jpeg'); /* Replace with your banner link */
+  height: 300px;
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding: 2rem;
+  background-blend-mode: overlay;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+/* 🛠 Card styling */
+.service-card {
+  transition: all 0.3s ease;
+  border-radius: 1rem;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
